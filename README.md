@@ -49,7 +49,7 @@ pip install tensorflow numpy opencv-python pillow scikit-learn matplotlib seabor
 
 ### Dataset
 
-The scripts expect an Amazon Forest satellite imagery dataset with paired images and deforestation masks, split into `Training`, `Validation`, and `Test` folders. Update the dataset paths at the top of `step_01_data_preprocessing.py` to point at your local copy (the original project was developed in Google Colab against a Google Drive path — see the code for the placeholder paths to replace).
+The scripts expect an Amazon Forest satellite imagery dataset with paired images and deforestation masks, split into `Training`, `Validation`, and `Test` folders. Update the dataset paths at the top of `Data_Preprocessing.py` to point at your local copy (the original project was developed in Google Colab against a Google Drive path — see the code for the placeholder paths to replace).
 
 ### Running the pipeline
 
